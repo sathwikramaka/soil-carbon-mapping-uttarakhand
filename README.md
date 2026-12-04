@@ -133,8 +133,8 @@ Figures and CSVs from the latest run are committed in [`output/`](output/).
 
 ## ⚠️ Limitations
 
-- Accuracy is low: the covariates explain roughly 5 % (Random Forest) to 13 % (blend) of SOC variation at new points inside the watershed, and nothing outside it.
-- 80 samples over ~117 km² is sparse. More samples, or rasters for further covariates (NDMI, BSI, NDVI statistics, CEC), would help more than another algorithm.
+- Accuracy is low: the covariates explain roughly 5 % (Random Forest) to 12 % (blend) of SOC variation at new points inside the watershed, and nothing outside it.
+- 80 samples over ~118 km² is sparse. More samples, or rasters for further covariates (NDMI, BSI, NDVI statistics, CEC), would help more than another algorithm.
 - Sample points and covariate rasters are not in the repository, so the map cannot be regenerated from a fresh clone.
 
 ## 👥 Team
