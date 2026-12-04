@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Soil Organic Carbon Mapping: Dhanolti, Uttarakhand"
+abstract: "Digital soil mapping of topsoil organic carbon at 30 m from 80 field samples, using Random Forest and a Random Forest + SVR blend on 27 Google Earth Engine covariates, with repeated-split and spatially blocked validation."
+authors:
+  - family-names: "Ramaka"
+    given-names: "Sathwik"
+  - family-names: "Yaswanthi"
+    given-names: "Kadiri"
+repository-code: "https://github.com/sathwikramaka/soil-carbon-mapping-uttarakhand"
+license: MIT
+date-released: 2026-06-10
+keywords:
+  - "soil organic carbon"
+  - "digital soil mapping"
+  - "random forest"
+  - "support vector regression"
+  - "SCORPAN"
+  - "spatial cross-validation"
+  - "Uttarakhand"
